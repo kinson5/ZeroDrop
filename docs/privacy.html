@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZeroDrop Privacy Policy / 隐私政策</title>
+<style>
+  :root {
+    --bg: #f5f7fb;
+    --card: #ffffff;
+    --text: #111827;
+    --sub: #4b5563;
+    --border: rgba(17, 24, 39, 0.08);
+    --accent: #059669;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0f17;
+      --card: #141a26;
+      --text: #f3f4f6;
+      --sub: #9ca3af;
+      --border: rgba(255, 255, 255, 0.10);
+      --accent: #34d399;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+  .top {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    margin-bottom: 22px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+  .brand img { width: 44px; height: 44px; border-radius: 10px; }
+  .brand span { font-size: 20px; font-weight: 700; }
+  .nav { display: flex; gap: 10px; }
+  .nav a {
+    padding: 7px 14px; border-radius: 8px; text-decoration: none; font-size: 13px; font-weight: 600;
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 16px; padding: 24px; margin-bottom: 18px;
+  }
+  h1 { margin: 0 0 6px; font-size: 24px; }
+  .meta { color: var(--sub); font-size: 13px; margin-bottom: 16px; }
+  h2 { margin: 20px 0 8px; font-size: 17px; }
+  p, li { color: var(--sub); font-size: 14.5px; }
+  ul { padding-left: 20px; margin: 6px 0 12px; }
+  a { color: var(--accent); }
+  footer { text-align: center; color: var(--sub); font-size: 13px; margin-top: 28px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="./index.html">
+      <img src="./logo.png" alt="ZeroDrop Logo">
+      <span>ZeroDrop Privacy Policy</span>
+    </a>
+    <div class="nav">
+      <a href="./index.html">Home</a>
+      <a href="./support.html">Support</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h1>Privacy Policy (English)</h1>
+    <div class="meta">Effective Date: December 2026 · Bundle ID: com.kinsonwu.zerodrop (iOS, iPadOS &amp; macOS)</div>
+
+    <h2>1. 100% Local Transfer &amp; Zero Cloud Relays</h2>
+    <p>ZeroDrop operates without remote relay servers, cloud databases, user accounts, or analytics/tracking SDKs. All transferred texts, photos, and files stream strictly within your local LAN/Hotspot, peer-to-peer Apple Bluetooth/AWDL link, or optical air-gap QR channel, and are never uploaded to public servers.</p>
+    <p><em>Note on Free Edition Config</em>: In the free edition, ZeroDrop may perform a read-only request to fetch the public featured-app configuration (<code>matrix_apps.json</code>) without sending any user, device, or transfer data. Activating the one-time "Remove All Ads Forever" purchase completely disables this request.</p>
+
+    <h2>2. Zero Personal Data Collection</h2>
+    <p>We do <strong>not</strong> collect, store, track, or transmit any personally identifiable information (PII), including names, phone numbers, email addresses, device identifiers (IDFA/IDFV), location data, access logs, or transferred contents.</p>
+
+    <h2>3. Permission Transparency</h2>
+    <ul>
+      <li><strong>Local Network</strong>: Used strictly inside your local LAN for HTTP transfer and peer discovery.</li>
+      <li><strong>Bluetooth</strong>: Used solely in Bluetooth P2P mode to discover nearby iPhone, iPad, and Mac devices without Wi-Fi.</li>
+      <li><strong>Camera</strong>: Used solely in Optical QR mode on iPhone/iPad to scan QR codes in real time. No video frames are recorded, cached, or uploaded (Mac decodes user-selected QR image files).</li>
+      <li><strong>Photos</strong>: Accessed strictly when you choose Photos to send, save a received image, or pick a QR image to decode.</li>
+      <li><strong>Zero Location Access</strong>: ZeroDrop never requests or accesses GPS or location permissions.</li>
+    </ul>
+
+    <h2>4. Self-Destruct &amp; Lifecycle Protection</h2>
+    <p>Tap <strong>Burn</strong> (or enable <strong>Auto-Wipe on Service Stop</strong>) to immediately erase in-memory messages, sandbox temporary files, and optical resume caches. On iOS/iPadOS, listeners and P2P broadcasts suspend immediately when backgrounded or locked. On macOS, active services remain running across window switches and clean up upon stop or quit.</p>
+
+    <h2>5. Contact</h2>
+    <p>For any privacy questions, contact us at <a href="https://github.com/kinson5/ZeroDrop/issues" target="_blank" rel="noopener">github.com/kinson5/ZeroDrop/issues</a>.</p>
+  </div>
+
+  <div class="card">
+    <h1>隐私政策（简体中文）</h1>
+    <div class="meta">生效日期：2026 年 12 月 · 严格遵循 Apple App Store 审核准则 5.1</div>
+    <p><strong>1. 100% 本地传输与零云端中继：</strong>ZeroDrop 无任何远程中继服务器、云端数据库或统计追踪 SDK。所有文本、照片与文件仅在本地局域网、苹果点对点蓝牙（P2P）或屏幕光学二维码之间流转，绝不上载至公网服务器（免费版仅可能只读拉取静态推荐配置且不携带任何用户/设备信息；激活去广告后完全停用该请求）。</p>
+    <p><strong>2. 零个人信息收集：</strong>不收集、不追踪、不上报姓名、手机号、邮箱、IDFA/IDFV、地理位置、网络日志或任何传输内容。</p>
+    <p><strong>3. 权限透明度：</strong>本地网络权限仅用于局域网通信；蓝牙权限仅用于免网搜寻苹果设备；相机权限仅用于 iPhone/iPad 光学扫码（不录制、不上传画面，Mac 端通过导入二维码图片识别）；相册权限仅在用户主动选图、存图或识码时访问；软件零定位权限。</p>
+    <p><strong>4. 阅后即焚与生命周期守卫：</strong>一键【自焚】与「停服自动焚毁」可立即抹除内存消息、沙盒临时文件及光学缓存。iOS 退后台或锁屏瞬间挂起断开监听，Mac 端切窗口保持传输稳定并于停服或退出时清理。</p>
+    <p><strong>5. 联系方式：</strong><a href="https://github.com/kinson5/ZeroDrop/issues" target="_blank" rel="noopener">https://github.com/kinson5/ZeroDrop/issues</a></p>
+  </div>
+
+  <footer>
+    &copy; 2026 Kinson Wu · <a href="./support.html">Support</a> · <a href="https://github.com/kinson5/ZeroDrop">GitHub</a>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZeroDrop Support &amp; Help Center / 技术支持</title>
+<style>
+  :root {
+    --bg: #f5f7fb;
+    --card: #ffffff;
+    --text: #111827;
+    --sub: #4b5563;
+    --border: rgba(17, 24, 39, 0.08);
+    --accent: #0071e3;
+    --accent-soft: rgba(0, 113, 227, 0.10);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0f17;
+      --card: #141a26;
+      --text: #f3f4f6;
+      --sub: #9ca3af;
+      --border: rgba(255, 255, 255, 0.10);
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+  .top {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    margin-bottom: 22px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+  .brand img { width: 44px; height: 44px; border-radius: 10px; }
+  .brand span { font-size: 20px; font-weight: 700; }
+  .nav { display: flex; gap: 10px; }
+  .nav a {
+    padding: 7px 14px; border-radius: 8px; text-decoration: none; font-size: 13px; font-weight: 600;
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 16px; padding: 24px; margin-bottom: 18px;
+  }
+  h1 { margin: 0 0 8px; font-size: 24px; }
+  h2 { margin: 22px 0 8px; font-size: 18px; }
+  h3 { margin: 16px 0 6px; font-size: 15px; }
+  p, li { color: var(--sub); font-size: 14.5px; }
+  ul, ol { padding-left: 20px; margin: 6px 0 12px; }
+  a { color: var(--accent); }
+  code { background: var(--accent-soft); padding: 2px 6px; border-radius: 6px; font-size: 13px; }
+  .cta {
+    display: inline-block; margin-top: 8px; padding: 10px 18px; border-radius: 10px;
+    background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: 14px;
+  }
+  footer { text-align: center; color: var(--sub); font-size: 13px; margin-top: 28px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="./index.html">
+      <img src="./logo.png" alt="ZeroDrop Logo">
+      <span>ZeroDrop Support</span>
+    </a>
+    <div class="nav">
+      <a href="./index.html">Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h1>Support &amp; Help Center (English)</h1>
+    <p>Thank you for using <strong>ZeroDrop</strong> on iPhone, iPad, and Mac. Below are quick-start instructions, troubleshooting tips, and direct support channels.</p>
+
+    <h2>1. Three Wireless Transfer Modes</h2>
+    <ol>
+      <li><strong>LAN &amp; Personal Hotspot (Cross-Platform)</strong>: Turn on the LAN Hotspot toggle, then scan the QR code or open the local URL (e.g. <code>http://192.168.x.x:8080</code>) from any browser on Windows, Mac, Linux, or Android. No app installation is needed on the peer device. Supports multi-GB files, HTTP Range resume, batch ZIP download, 4-digit PIN lock, iOS Share Sheet, Mac Finder drag-and-drop, and iCloud download progress alerts.</li>
+      <li><strong>Apple Bluetooth P2P (No Wi-Fi / No Hotspot)</strong>: Switch two nearby Apple devices (iPhone, iPad, or Mac) to Bluetooth P2P, turn both toggles on, and grant Local Network &amp; Bluetooth permissions. Devices auto-discover via BLE and transfer over encrypted AWDL 5 GHz direct Wi-Fi.</li>
+      <li><strong>Air-Gapped Optical QR</strong>: Zero RF emission. Send instant text QR codes or files (Images ≤ 5 MB, Docs ≤ 3 MB, Other ≤ 1 MB) using Single, Dual, or Quad fountain QR carousels at 10 or 16 FPS with offline breakpoint resume. On Mac, tap Scan to decode QR images from Photos or local files/screenshots.</li>
+    </ol>
+
+    <h2>2. Frequently Asked Questions</h2>
+    <h3>Why can't my browser reach the local IP URL?</h3>
+    <ul>
+      <li>Ensure both devices are on the same Wi-Fi network (or connected to your iPhone Personal Hotspot) and that client/AP isolation is disabled on the router.</li>
+      <li>Verify <strong>Local Network</strong> permission is enabled in iOS/macOS System Settings for ZeroDrop.</li>
+      <li>If the 4-digit LAN Access PIN is enabled, enter the PIN shown on the host screen.</li>
+    </ul>
+
+    <h3>How do I restore "Remove All Ads Forever"?</h3>
+    <p>All core transfer features are 100% free. If you purchased the optional one-time ad removal (<code>com.kinsonwu.zerodrop.removeads</code>), make sure you are signed into the same Apple ID on your iPhone, iPad, or Mac, open <strong>No Ads</strong> (or <em>Settings → Remove All Ads Forever</em>), and tap <strong>Restore Purchases</strong>.</p>
+
+    <h2>3. Contact &amp; Bug Reports</h2>
+    <p>Need help or found a bug? Submit an issue directly on GitHub with your device model, OS version, and steps to reproduce—we respond quickly.</p>
+    <a class="cta" href="https://github.com/kinson5/ZeroDrop/issues" target="_blank" rel="noopener">Open Support Issue on GitHub</a>
+  </div>
+
+  <div class="card">
+    <h1>简体中文 · 技术支持与常见问题</h1>
+    <p>欢迎使用 <strong>ZeroDrop</strong>（iPhone / iPad / Mac 通用购买）。以下为三大无线传输引擎说明与常见排查指引：</p>
+    <ol>
+      <li><strong>局域网 / 个人热点</strong>：开启开关后，电脑、安卓或另一台手机通过相机扫码或浏览器打开局域网地址即可双向传文本、原图与 GB 级大文件。支持 iOS 系统分享、Mac 访达拖放即发、iCloud 云端素材下载提示、4 位 PIN 口令与停服断连锁定。</li>
+      <li><strong>苹果蓝牙点对点 P2P</strong>：两台邻近的 iPhone / iPad / Mac 无需连接路由器或开启热点，开启开关并授予蓝牙与本地网络权限即可自动建立硬件加密直连。</li>
+      <li><strong>光学动态二维码</strong>：物理单向隔离零辐射。支持纯文本、图片（≤ 5 MB）、文档（≤ 3 MB）与其他文件（≤ 1 MB）的 10/16 FPS 喷泉轮播与断点续传；Mac 端支持从相册或本地文件/截图导入二维码图片识别。</li>
+    </ol>
+    <p><strong>如何恢复无广告权益？</strong> 全部核心功能均对所有用户免费开放；若您已买断去广告（<code>com.kinsonwu.zerodrop.removeads</code>），在同 Apple ID 下的 iPhone、iPad 或 Mac 上打开「去广告 → 恢复购买」即可同步解锁。</p>
+    <p><strong>问题反馈与技术支持</strong>：<a href="https://github.com/kinson5/ZeroDrop/issues" target="_blank" rel="noopener">https://github.com/kinson5/ZeroDrop/issues</a></p>
+  </div>
+
+  <footer>
+    &copy; 2026 Kinson Wu · <a href="./privacy.html">Privacy Policy</a> · <a href="https://github.com/kinson5/ZeroDrop">GitHub</a>
+  </footer>
+</div>
+</body>
+</html>
